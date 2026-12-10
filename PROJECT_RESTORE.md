@@ -63,7 +63,9 @@ python apps\ai_sentinel\sentinel.py
 
 ## 7. Required secrets / env
 
-- Supabase / Gemini keys as used in mobile/web `.env` files (see SUPABASE_INTEGRATION_GUIDE.md). Do not commit secrets.
+- No root `.env.example`. Typical names used on disk/docs: `EXPO_PUBLIC_SUPABASE_URL`, `EXPO_PUBLIC_SUPABASE_ANON_KEY`, `EXPO_PUBLIC_API_BASE_URL`, `EXPO_PUBLIC_GEMINI_API_KEY`, `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, `VITE_API_BASE_URL`, and for sentinel `SUPABASE_URL`, `SUPABASE_SERVICE_KEY` (see `apps/ai_sentinel/config.py` and SUPABASE_INTEGRATION_GUIDE.md).
+- Also check `apps/mobile/secrets.ts` for local keys — do not commit secrets.
+- Prior local `.venv` was Python **3.13.x**; if YOLO/torch wheels fail, recreate the sentinel venv on **3.10–3.12**.
 
 ## 8–10. Run / SSD / Verify
 
